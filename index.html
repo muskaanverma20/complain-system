@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:linear-gradient(145deg,#0a2658,#afc2e4);
+}
+
+.login-container{
+    width:300px;
+    padding:20px;
+    border-radius:8px;
+    background:white;
+    box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+
+.login-container input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+.login-container button{
+    width:100%;
+    padding:10px;
+    background:#063db4;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+#msg{
+    text-align:center;
+    margin-top:10px;
+}
+.error{color:red;}
+.success{color:green;}
+</style>
+
+</head>
+
+<body>
+
+<div class="login-container">
+<h2 class="text-center">Login</h2>
+
+<input type="text" id="username" placeholder="Username">
+<input type="password" id="password" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<p id="msg"></p>
+
+<p style="text-align:center;">New user? <a href="register.html">Register</a></p>
+</div>
+
+<script>
+
+// direct redirect
+if(localStorage.getItem("isLogin")){
+    window.location.href = "index.html";
+}
+
+function login(){
+
+let u = document.getElementById("username").value.trim();
+let p = document.getElementById("password").value.trim();
+let msg = document.getElementById("msg");
+
+// Empty validation
+if(u === "" || p === ""){
+    msg.innerHTML = "<span class='error'>Please fill all fields</span>";
+    return;
+}
+
+// Admin login
+if(u === "admin" && p === "12345"){
+
+    localStorage.setItem("isLogin","true"); //  SAVE LOGIN
+    msg.innerHTML = "<span class='success'>Login Successful</span>";
+
+    setTimeout(()=>{
+        window.location.href = "admin.html";
+    },1000);
+}
+
+// Normal user login
+else{
+
+    localStorage.setItem("isLogin","true"); // SAVE LOGIN
+    msg.innerHTML = "<span class='success'>Login Successful</span>";
+
+    setTimeout(()=>{
+        window.location.href = "index.html";
+    },1000);
+}
+
+}
+</script>
+
+</body>
+</html>

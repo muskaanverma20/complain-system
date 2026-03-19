@@ -1,0 +1,159 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint registration and management system</title>
+  <link rel="stylesheet" href="css/style.css" >
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+      <script src="script.js">  
+        // AUTO REDIRECT
+        window.onload = function(){
+        window.location.href = "index.html";
+       }
+      </script>
+      <header>
+        <nav class="d-flex justify-content-between">
+            <div class=" text-left d-flex">
+                <!--<img src="img/complain_logo-removebg-preview.png" class="h-25" alt="logo">-->
+                    <h2>Complaint Registration & Management System</h2>
+            </div>
+            <div class=" text-right ">
+                <button onclick="gotohome()">Home</button>
+                <button onclick="gotoadmin()">ADMIN</button>
+                <button onclick="gotologin()" class="txt-blue text-center bg-light ">Login</button>
+        </div>
+        </nav>
+    </header>
+     <section id="band" class="pb-5 pt-5 ">
+        <div class="container ">
+             <div class="section-header text-center txt-navy p-4 ">
+               <h1>Welcome To The Complaint Registration & Management System</h1>
+                  <div class="subtitle text-center txt-grey">
+                    Submit and track your complaints with ease
+                   </div>
+                   </div>
+                </div>
+                   <div class="d-flex col-12 mt-2">
+                      <div class=" col-3 me-2 ms-3 ">
+                        <img src="D:\html\complaintform\img\complain.webp" class="w-100 h-100" alt="">
+                    </div>
+                    <div class="img1 col-3 me-2 ms-1 bg-light cont slide-right ">
+                        <img src="D:\html\complaintform\img\register.png" class="w-50 h-50 pt-5 ps-5 pe-5" alt="">
+                           <div class="section-cont txt-blue text-center pt-1 ps-2 pe-2 pb-1">
+                                <p><b class="font-size">Register a Complaint</b></p>
+                                <p class="txt-dark">Submit your issues quickly</p>
+                            </div>
+                    </div>
+                    <div class="img2 col-3 ms-1 me-2 bg-light cont slide-right">
+                        <img src="D:\html\complaintform\img\track.png" class="w-50  h-50 pt-5 ps-5 pe-5  " alt="">
+                           <div class="section-cont txt-blue text-center pt-1 ps-2 pe-2 pb-1">
+                                <p><b class="font-size">Track Your Complaint </b></p>
+                                <p class="txt-dark "> View status and updates details</p>
+                            </div>
+                       </div>
+                    <div class="img3 col-3 ms-1 me-3 bg-light slide-right cont">
+                        <img src="D:\html\complaintform\img\resolve.png" class="w-50 h-60 pt-5 ps-5 pe-5" alt="">
+                        <div class="section-cont txt-blue text-center ps-2 pe-2 pb-1">
+                                <p><b class="font-size">Manage & Resolve </b></p>
+                                <p class="txt-dark">Updates and resolve complaints </p>
+                            </div>
+                         </div>
+                        </div>
+                        <div class="button position-relative">
+                        <button onclick="gotoregister()" class="txt-light bg-blue p-2 position-absolute  translate border-none s-30 mt-3"><b>Register a Complaint</b></button>
+                        <button onclick="gotoadmin()" class=" button2 txt-blue bg-light p-2 position-absolute translate border-none s-50 mt-3"><b>View complaints</b></button>
+                        </div>
+                     </div>
+        </section>
+    <section id="managements">
+        <div class="container">
+            <h1 class="text-center mt-4 txt-navy"> Complaint managements System </h1>
+            <br>
+            <div class="box bg-grey">
+                <div class="border-bottom border-dark">
+                    <p class="ms-3 pt-2 txt-dark"> If you want to place complaint frist of all register yourself in <a href="#" class="txt-blue"> User registration</a> </p>
+                </div>
+                <div class="border-bottom border-dark">
+                    <p class="ms-3 txt-dark"> After registration login in to <a href="#" class="txt-blue">User Login</a> </p>
+                </div>
+                <div class="border-bottom border-dark">
+                    <p class="ms-3 txt-dark"> Then set your personal information. And in complaint section select type and sub type complaint.</p>
+                </div>
+                <div class="border-bottom border-dark">
+                    <p class="ms-3 txt-dark"> After writing your complaint submit your complaint and wait for response on it. </p>
+                </div>
+                <div>
+                    <p class="ms-3 pb-2 txt-dark"> You can see your complaint status on your dashboard.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="content2 ">
+        <div class="container-fluid bg-navy cont mt-5 w-100">
+               <div class="d-flex">
+                <div class="col-4  text-center">
+                    <br><br><br>
+                    <h3 class="txt-navy mb-3">Contact US</h3>
+                    <form >
+                        <input type="text" placeholder="Name" class="ps-2 pt-2 pb-2 pe-2 w-75 border-none form">
+                        <br><br>
+                        <input type="text" placeholder="Email" class="ps-2 pt-2 pb-2 pe-2 w-75 border-none form">
+                        <br><br>
+                        <input type="tel" placeholder="Phone" class="ps-2 pt-2 pb-2 pe-2 w-75 border-none form">
+                        <br><br>
+                        <input type="text" placeholder="Message" class="ps-2 pt-2 pb-2 pe-2 w-75 border-none form">
+                        <br><br>
+                        <button class="bg-blue btn1">Submit</button>
+                    </form>
+                </div>
+                <div class="col-4 text-center">
+                    <br><br><br>
+                    <h3 class="txt-navy mb-3"> About US</h3>
+                        <ul class="about-item ">
+                             <li><a href="a">About Us</a></li><br/>
+                             <li><a href="a">Your Complaint, our responsibility.</a></li><br>
+                             <li><a href="a">Public grievance</a></li><br>
+                             <li><a href="a">Complaint System</a></li><br>
+                             <li><a href="a">Privacy policy</a></li><br>
+                              <li><a href="a">Terms&Condition</a></li><br>
+                             <li><a href="a">Disclaminer</a></li><br>
+                             <li><a href="a">Help</a></li><br>
+                             <li><a href="a">Teams</a></li><br>
+                        </ul>
+                </div>
+                <div class="text-center col-4">
+                    <br><br><br>
+                     <h3 class="txt-navy mb-3">Contact Details</h3>
+                     <p><i class="fa-solid fa-location-dot"></i>Location </p>
+                     <p><i class="fa-solid fa-phone"></i>0044123123</p>
+                     <p><i class="fa-solid fa-envelope"></i>ex@mail.com</p>
+                     <h3> We accept</h3>
+                  <h2 class="icons">
+                        <i class="fa-brands fa-square-facebook icons"></i>
+                        <i class="fa-brands fa-instagram icons"></i>
+                        <i class="fa-brands fa-square-snapchat icons"></i>
+                        <i class="fa-brands fa-twitter icons"></i>
+                        <i class="fa-brands fa-pinterest-p icons"></i>
+                        <i class="fa-brands fa-linkedin-in icons"></i>
+                </h2>
+                 </div>
+                </div>
+                <br><br><br>
+                </div>
+                </section>
+                <section>
+                    <div class="container-fluid bg-lightblue">
+                        <br>
+                        <div class="text-center txt-light">
+                            <p id="copyright">© ${year} Complaint Portal. All rights reserved.
+</p>
+                        </div>
+                        <br>
+                    </div>
+                </section>
+</body>
+</html
+
